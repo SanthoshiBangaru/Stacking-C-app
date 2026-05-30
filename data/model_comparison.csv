@@ -1,0 +1,5 @@
+Model,Accuracy,Rank
+Random Forest,1.0,1
+Stacking Classifier,0.9722222222222222,2
+Gradient Boosting,0.9444444444444444,3
+KNN,0.8055555555555556,4

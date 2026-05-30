@@ -1,0 +1,109 @@
+/* =========================================================
+   GLOBAL APP STYLING
+   ========================================================= */
+
+   .stApp {
+
+    background: linear-gradient(
+        135deg,
+        #2d0b16 0%,
+        #5e1224 35%,
+        #8b0000 70%,
+        #c04040 100%
+    );
+    min-height: 100vh;
+    font-family: 'Segoe UI', sans-serif;
+
+}
+
+/* MAIN CONTAINER */
+
+.main .block-container {
+    background: rgba(255,255,255,0.18);
+    backdrop-filter: blur(12px);
+    border-radius: 25px;
+    padding: 2rem;
+    margin-top: 15px;
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+/* HEADINGS */
+
+h1 {
+    text-align: center;
+    color: #1e1b4b;
+    font-size: 42px;
+}
+
+h2,h3 {
+    color: #312e81;
+}
+
+/* METRICS */
+
+div[data-testid="metric-container"] {
+    background: white;
+    padding: 18px;
+    border-radius: 16px;
+    box-shadow: 0 8px 15px rgba(0,0,0,0.08);
+}
+
+/* BUTTON */
+
+.stButton > button {
+    background: linear-gradient(
+        135deg,
+        #7c3aed,
+        #4f46e5
+    );
+    color: white;
+    border: none;
+    border-radius: 12px;
+    padding: 10px 25px;
+    font-weight: bold;
+}
+
+.stButton > button:hover {
+    transform: translateY(-2px);
+}
+
+/* DATAFRAME */
+
+div[data-testid="stDataFrame"] {
+    background: rgba(255,255,255,0.8);
+    border-radius: 16px;
+}
+
+/* SIDEBAR */
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(
+        180deg,
+        #ede9fe,
+        #dbeafe
+    );
+}
+
+/* PREDICTION BOX */
+
+.prediction-box {
+    background: linear-gradient(
+        135deg,
+        #ede9fe,
+        #ddd6fe
+    );
+    padding: 25px;
+    border-radius: 18px;
+    text-align: center;
+    font-size: 26px;
+    font-weight: bold;
+    color: #4c1d95;
+}
+
+/* PLOTS */
+
+.stPlotlyChart {
+    background: rgba(255,255,255,0.75);
+    border-radius: 16px;
+    padding: 10px;
+}
